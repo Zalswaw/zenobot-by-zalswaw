@@ -1,5 +1,5 @@
 #include <zenobot.h>
-zenobot ichibot;
+zenobot zeno;
 
 /* 
 Lakukan kalibrasi sensor terlebih dahulu.
@@ -13,30 +13,30 @@ Untuk melakukan path planning gunakan example WITH INDEX.
 
 void setup() {
   /* Init Robot */
-  ichibot.begin();
+  zeno.begin();
 
   /* Set PID (Kp, Ki, Kd) */
-  ichibot.setPID(18, 0.4 , 0.5);
+  zeno.setPID(18, 0.4 , 0.5);
 
   /* Logika untuk mengatur polaritas motor jika arah terbalik
   Cari kombinasi yang tepat agar logika arah putaran motor dc sesuai. pilih salah satu dibawah ini:
-  ichibot.polaritasMotor(0, 0);
-  ichibot.polaritasMotor(1, 0);
-  ichibot.polaritasMotor(0, 1);
-  ichibot.polaritasMotor(1, 1);
+  zeno.polaritasMotor(0, 0);
+  zeno.polaritasMotor(1, 0);
+  zeno.polaritasMotor(0, 1);
+  zeno.polaritasMotor(1, 1);
   */
-  ichibot.polaritasMotor(1, 0);
+  zeno.polaritasMotor(1, 0);
 
   /* Mengatur logika belok robot atau index */
-  ichibot.setIndex(0, LURUS,  0, S_SEMUA, 120, 10000);
+  zeno.setIndex(0, LURUS,  0, S_SEMUA, 120, 10000);
 
   /* Mengatur nomor index untuk robot berhenti */
-  ichibot.stopIndex(0);
+  zeno.stopIndex(0);
 }
 
 void loop() {
   /* Program utama menjalankan robot, tidak perlu dirubah */
-  ichibot.RobotLoop();
+  zeno.RobotLoop();
 }
 
 
