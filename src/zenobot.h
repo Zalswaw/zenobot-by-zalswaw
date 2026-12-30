@@ -345,6 +345,16 @@ public:
     saveSetting();
   }
 
+  void setLangkah(byte index, int L, int R, int D, unsigned int sensor0, unsigned int sensor1, byte modeSensor, byte SA, long TA)
+  {
+    setIndex(index, L, R, D, sensor0, sensor1, modeSensor, SA, TA);
+  }
+
+  void stopLangkah(byte idx)
+  {
+    stopIndex(idx);
+  }
+
   void calibrate_sensor()
   {
     unsigned int minValue[8] = {1023, 1023, 1023, 1023, 1023, 1023, 1023, 1023};
@@ -484,7 +494,7 @@ public:
     lcd.setCursor(0, 30);
     lcd.print(F("ZENO BOT LINE FOLLOWER"));
     lcd.setCursor(25, 45);
-    lcd.print(F("WWW.ICHIBOT.ID"));
+    lcd.print(F("WWW.zalswaw.ID"));
     lcd.display();
 
     delay(1000);

@@ -18,8 +18,10 @@ S_SEMUA	LITERAL1
 #######################################
 setCheckPoint		KEYWORD1
 stopIndex		KEYWORD1
+stopLangkah		KEYWORD1
 setPID			KEYWORD1
 setIndex		KEYWORD1
+setLangkah		KEYWORD1
 RobotLoop       	KEYWORD1
 polaritasMotor  	KEYWORD1
 
