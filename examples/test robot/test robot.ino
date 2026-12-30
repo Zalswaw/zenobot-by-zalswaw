@@ -2,13 +2,12 @@
 zenobot zeno;
 
 /* 
-Lakukan kalibrasi sensor terlebih dahulu.
-
-Program ini akan menjalankan robot dengan kecepatan 120 selama 10 detik atau 10000 mS.
-jalankan robot dilintasan melingkar atau kotak.
-program ini hanya untuk melakukan test bahwa robot dapat berjalan normal mengikuti garis.
-
-Untuk melakukan path planning gunakan example WITH INDEX.
+Petunjuk Penggunaan Program
+1. Sebelum menjalankan program, lakukan kalibrasi sensor terlebih dahulu.
+2. Program ini digunakan untuk menguji apakah robot dapat berjalan mengikuti garis dengan baik.
+3. Robot akan berjalan 
+4. Uji coba robot pada lintasan berbentuk lingkaran atau kotak.
+5. Pastikan robot dapat mengikuti garis tanpa keluar dari lintasan
 */
 
 void setup() {
