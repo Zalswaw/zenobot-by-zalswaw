@@ -1,0 +1,36 @@
+#######################################
+# Datatypes (KEYWORD1)
+#######################################
+
+zenobot	KEYWORD1
+
+S_KIRI	        LITERAL1
+S_KANAN	      	LITERAL1
+S_KIRI_KANAN	LITERAL1
+S_KIRI_TENGAH	LITERAL1
+S_KANAN_TENGAH	LITERAL1
+S_SEMUA	LITERAL1
+
+#######################################i
+
+
+# Methods and Functions (KEYWORD2)
+#######################################
+setCheckPoint		KEYWORD1
+stopIndex		KEYWORD1
+setPID			KEYWORD1
+setIndex		KEYWORD1
+RobotLoop       	KEYWORD1
+polaritasMotor  	KEYWORD1
+
+#######################################
+# Constants (LITERAL1)
+#######################################
+KIRI	LITERAL1
+KANAN	LITERAL1
+LURUS	LITERAL1
+STOP	LITERAL1
+PUTAR_KANAN LITERAL1
+PUTAR_KIRI LITERAL1
+
+#######################################
